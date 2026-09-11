@@ -140,7 +140,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-11/",
     "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
     "cpu_type": "i5",
     "cpu_model": "i5-1334U",
@@ -666,10 +666,6 @@
       {
         "label": "סוג האחריות",
         "value": "Dell 3Yr OnSite Warranty"
-      },
-      {
-        "label": "סינון צבע",
-        "value": "כסוף"
       }
     ]
   },
@@ -1358,7 +1354,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-12/",
     "image": "https://cms.co.il/wp-content/uploads/2026/06/Essential-15-Alumimum-scaled-e1772967927203-300x213-1.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "i7-1355U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Windows 11 Home",
     "cpu_type": "i7",
     "cpu_model": "i7-1355U",
@@ -2142,7 +2138,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-16-pc16250/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25580-600x371.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 5-235U | 512GB | 16GB | Intel Graphics | 16' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-235U",
@@ -3042,10 +3038,6 @@
       {
         "label": "סינון אחריות",
         "value": "3Year"
-      },
-      {
-        "label": "סינון סוג כרטיס מסך",
-        "value": "NVIDIA GeForce"
       }
     ]
   },
@@ -5874,6 +5866,140 @@
     ]
   },
   {
+    "sku": "LT-RD33-17110",
+    "name": "Dell Pro 16 Plus PB16250",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-16-plus-pb16250-5/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25521-600x344.png",
+    "inStock": false,
+    "rawSpec": "Ultra 7-255U | 1TB | 32GB | Intel Graphics | 16' | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 7",
+    "cpu_model": "Ultra 7-255U",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": "16",
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Platinum Silver (Aluminum)"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) Ultra 7 255U (12 TOPS NPU, 12 cores, up to 5.2 GHz)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "1 x 32 GB, DDR5, 5600 MT/s"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "1"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "64GB"
+      },
+      {
+        "label": "אמצעי הצבעה",
+        "value": "Fingerprint Reader only (No Smart Card Reader), Control Vault 3+, includes RJ-45"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1 TB TLC SSD"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "16\", Non-Touch, FHD+, 300 nit, 45% NTSC, Anti-Glare, FHD+IR Cam"
+      },
+      {
+        "label": "גודל",
+        "value": "16\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1920 x 1200"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "FHD HDR + IR Camera, Facial Recognition, TNR, Camera Shutter, Microphone"
+      },
+      {
+        "label": "מסך מגע",
+        "value": "NO"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel® Wi-Fi 6E AX211, 2×2, 802.11ax, Bluetooth® 5.3 card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel® Wi-Fi 6E AX211, 2×2, 802.11ax, Bluetooth® 5.3 card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Intel Graphics"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Cirrus Logic audio output processing"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones"
+      },
+      {
+        "label": "USB",
+        "value": "2 x USB Type-C Thunderbolt™ 4.0 with Power Delivery 3.1 & DisplayPort 2.1 2 x USB 3.2 Gen 1 Type-A (1x with Power share)"
+      },
+      {
+        "label": "RJ-45",
+        "value": "YES"
+      },
+      {
+        "label": "HDMI",
+        "value": "1 x HDMI 2.1"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro Eng"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting Weight: 1.84kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-cell, 45 Wh, ExpressCharge Capable, ExpressCharge Boost Capable"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "Fingerprint Reader only (No Smart Card Reader), Control Vault 3+, includes RJ-45"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Hebrew backlit Copilot key keyboard, 79-key"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
     "sku": "LT-RD33-17093",
     "name": "Dell Pro 14 Plus PB14250",
     "category": "laptops",
@@ -6012,140 +6138,6 @@
       {
         "label": "סינון תכונות",
         "value": "RJ-45, קורא טביעת אצבע"
-      }
-    ]
-  },
-  {
-    "sku": "LT-RD33-17110",
-    "name": "Dell Pro 16 Plus PB16250",
-    "category": "laptops",
-    "family": "Dell Pro",
-    "url": "https://cms.co.il/product/dell-pro-16-plus-pb16250-5/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25521-600x344.png",
-    "inStock": true,
-    "rawSpec": "Ultra 7-255U | 1TB | 32GB | Intel Graphics | 16' | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra 7",
-    "cpu_model": "Ultra 7-255U",
-    "ram_gb": 32,
-    "disk_gb": 1024,
-    "screen_size": "16",
-    "gpu_type": "Intel Graphics",
-    "os": "Windows 11 Pro",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Platinum Silver (Aluminum)"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel(R) Core(TM) Ultra 7 255U (12 TOPS NPU, 12 cores, up to 5.2 GHz)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "1 x 32 GB, DDR5, 5600 MT/s"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "1"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "64GB"
-      },
-      {
-        "label": "אמצעי הצבעה",
-        "value": "Fingerprint Reader only (No Smart Card Reader), Control Vault 3+, includes RJ-45"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1 TB TLC SSD"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "16\", Non-Touch, FHD+, 300 nit, 45% NTSC, Anti-Glare, FHD+IR Cam"
-      },
-      {
-        "label": "גודל",
-        "value": "16\""
-      },
-      {
-        "label": "רזולוציה",
-        "value": "1920 x 1200"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "FHD HDR + IR Camera, Facial Recognition, TNR, Camera Shutter, Microphone"
-      },
-      {
-        "label": "מסך מגע",
-        "value": "NO"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Intel® Wi-Fi 6E AX211, 2×2, 802.11ax, Bluetooth® 5.3 card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Intel® Wi-Fi 6E AX211, 2×2, 802.11ax, Bluetooth® 5.3 card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Intel Graphics"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2 x 2W Speakers, Cirrus Logic audio output processing"
-      },
-      {
-        "label": "מיקרופון מובנה",
-        "value": "2 x Noise Canceling Microphones"
-      },
-      {
-        "label": "USB",
-        "value": "2 x USB Type-C Thunderbolt™ 4.0 with Power Delivery 3.1 & DisplayPort 2.1 2 x USB 3.2 Gen 1 Type-A (1x with Power share)"
-      },
-      {
-        "label": "RJ-45",
-        "value": "YES"
-      },
-      {
-        "label": "HDMI",
-        "value": "1 x HDMI 2.1"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro Eng"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting Weight: 1.84kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3-cell, 45 Wh, ExpressCharge Capable, ExpressCharge Boost Capable"
-      },
-      {
-        "label": "קורא טביעת אצבע",
-        "value": "Fingerprint Reader only (No Smart Card Reader), Control Vault 3+, includes RJ-45"
-      },
-      {
-        "label": "מקלדת מוארת",
-        "value": "Hebrew backlit Copilot key keyboard, 79-key"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
       }
     ]
   },
@@ -6512,10 +6504,6 @@
       {
         "label": "סינון אחריות",
         "value": "3Year"
-      },
-      {
-        "label": "סינון סוג כרטיס מסך",
-        "value": "NVIDIA GeForce"
       }
     ]
   },
@@ -6526,7 +6514,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-16-plus-db16250-7/",
     "image": "https://cms.co.il/wp-content/uploads/2025/05/L_25180-600x448.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 9-288V | 1TB | 32GB | Intel Arc GPU | 16' | Touch | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-288V",
@@ -6760,10 +6748,6 @@
       {
         "label": "סינון אחריות",
         "value": "3Year"
-      },
-      {
-        "label": "סינון סוג כרטיס מסך",
-        "value": "NVIDIA GeForce"
       }
     ]
   },
@@ -9704,7 +9688,7 @@
     "family": "XPS",
     "url": "https://cms.co.il/product/xps-14-da14260-4/",
     "image": "https://cms.co.il/wp-content/uploads/2026/03/XPS-14-DA14260-600x400.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra X7-358H | 1TB | 32GB | Intel Arc GPU | 14' | Touch | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra X7",
     "cpu_model": "Ultra X7-358H",
@@ -11602,7 +11586,7 @@
     "family": "Dell Pro Max Plus",
     "url": "https://cms.co.il/product/dell-pro-max-plus-18-mb18250-2/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25648.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 9-285HX | 1TB | 32GB | RTX PRO 3000 Blackwell | 18' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285HX",
@@ -15277,141 +15261,6 @@
     ]
   },
   {
-    "sku": "OP-RD09-16001",
-    "name": "Dell 24 Monitor - SE2425HM -IPS, HDMI + VGA",
-    "category": "monitors",
-    "family": "Dell",
-    "url": "https://cms.co.il/product/dell-24-monitor-se2425hm-ips-hdmi-vga/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25406-600x517.png",
-    "inStock": false,
-    "rawSpec": "24' | 1920x1080 at 100 Hz | HDMI, VGA | 3Year",
-    "screen_size": "24",
-    "resolution_raw": "1920x1080 at 100 Hz",
-    "resolution": "1920x1080",
-    "resolution_label": null,
-    "refresh_hz": 100,
-    "ports": [
-      "HDMI",
-      "VGA"
-    ],
-    "touch": false,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "Display Area",
-        "value": "24\""
-      },
-      {
-        "label": "Aspect Ratio",
-        "value": "16:9"
-      },
-      {
-        "label": "Backlight Technology",
-        "value": "LED"
-      },
-      {
-        "label": "Antiglare",
-        "value": "YES"
-      },
-      {
-        "label": "Panel Type",
-        "value": "IPS"
-      },
-      {
-        "label": "Maximum  Resolution",
-        "value": "1920×1080 at 100 Hz"
-      },
-      {
-        "label": "Viewing Angle",
-        "value": "178° vertical / 178° horizontal"
-      },
-      {
-        "label": "Contrast Ratio",
-        "value": "1,000:1"
-      },
-      {
-        "label": "Pixel Size",
-        "value": "0.2745 mm x 0.2745 mm"
-      },
-      {
-        "label": "Brightness",
-        "value": "250cd/m2 (typical)"
-      },
-      {
-        "label": "Response Time",
-        "value": "5ms GTG 8ms GTG"
-      },
-      {
-        "label": "Color Support",
-        "value": "72% NTSC (CIE 1931)"
-      },
-      {
-        "label": "Internal Speakers",
-        "value": "No"
-      },
-      {
-        "label": "Optional Soundbar",
-        "value": "No"
-      },
-      {
-        "label": "Connectivity",
-        "value": "1x HDMI 1.4 1x VGA"
-      },
-      {
-        "label": "Security",
-        "value": "Security lock slot"
-      },
-      {
-        "label": "Height with stand",
-        "value": "45.9cm"
-      },
-      {
-        "label": "Width",
-        "value": "62.3cm"
-      },
-      {
-        "label": "Depth",
-        "value": "19.9cm"
-      },
-      {
-        "label": "Height-adjustable",
-        "value": "NO"
-      },
-      {
-        "label": "Tilt",
-        "value": "YES"
-      },
-      {
-        "label": "Swivel",
-        "value": "NO"
-      },
-      {
-        "label": "Pivot",
-        "value": "NO"
-      },
-      {
-        "label": "VESA Mount",
-        "value": "YES"
-      },
-      {
-        "label": "Voltage Required",
-        "value": "AC 120/230 V (50/60 Hz)"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "20W (On mode)"
-      },
-      {
-        "label": "Warranty",
-        "value": "3 שנים באתר הלקוח"
-      },
-      {
-        "label": "What's In the Box",
-        "value": "1 x Power Cable 1 x HDMI Cable – 1.80 m"
-      }
-    ]
-  },
-  {
     "sku": "OP-RD09-16881",
     "name": "Dell 24 Monitor - SE2426H",
     "category": "monitors",
@@ -19066,6 +18915,137 @@
     ]
   },
   {
+    "sku": "OP-RD09-16043",
+    "name": "Alienware 27 Gaming Monitor - AW2725DM",
+    "category": "monitors",
+    "family": "Alienware",
+    "url": "https://cms.co.il/product/alienware-27-gaming-monitor-aw2725dm/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25656-600x678.png",
+    "inStock": false,
+    "rawSpec": "27' | 2560 x 1440 at 180Hz | Display Port, HDMI | 3Year",
+    "screen_size": "27",
+    "resolution_raw": "2560 x 1440 at 180Hz",
+    "resolution": "2560x1440",
+    "resolution_label": null,
+    "refresh_hz": 180,
+    "ports": [
+      "Display Port",
+      "HDMI"
+    ],
+    "touch": false,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "Display Area",
+        "value": "27\""
+      },
+      {
+        "label": "Aspect Ratio",
+        "value": "16:9"
+      },
+      {
+        "label": "Backlight Technology",
+        "value": "LED"
+      },
+      {
+        "label": "Antiglare",
+        "value": "YES"
+      },
+      {
+        "label": "Panel Type",
+        "value": "IPS"
+      },
+      {
+        "label": "Maximum  Resolution",
+        "value": "2560 x 1440 at 180Hz"
+      },
+      {
+        "label": "Viewing Angle",
+        "value": "178X178"
+      },
+      {
+        "label": "Contrast Ratio",
+        "value": "1,000:1"
+      },
+      {
+        "label": "Pixel Size",
+        "value": "0.2331 mm x 0.2331 mm"
+      },
+      {
+        "label": "Brightness",
+        "value": "400 cd/m²"
+      },
+      {
+        "label": "Response Time",
+        "value": "2ms GTG (Super Fast) 4ms GTG (Fast) 1ms GTG (Extreme Mode)"
+      },
+      {
+        "label": "Color Support",
+        "value": "95% DCI-P3 (CIE 1976)"
+      },
+      {
+        "label": "Internal Speakers",
+        "value": "No"
+      },
+      {
+        "label": "Optional Soundbar",
+        "value": "No"
+      },
+      {
+        "label": "Connectivity",
+        "value": "2 HDMI, 1 DisplayPort 1.4"
+      },
+      {
+        "label": "Height with stand",
+        "value": "51 cm"
+      },
+      {
+        "label": "Width",
+        "value": "61 cm"
+      },
+      {
+        "label": "Depth",
+        "value": "20 cm"
+      },
+      {
+        "label": "Height-adjustable",
+        "value": "YES"
+      },
+      {
+        "label": "Tilt",
+        "value": "YES"
+      },
+      {
+        "label": "Swivel",
+        "value": "YES"
+      },
+      {
+        "label": "Pivot",
+        "value": "YES"
+      },
+      {
+        "label": "VESA Mount",
+        "value": "YES"
+      },
+      {
+        "label": "Voltage Required",
+        "value": "100V AC to 240V AC"
+      },
+      {
+        "label": "Power Consumption",
+        "value": "25 W"
+      },
+      {
+        "label": "Warranty",
+        "value": "3 Years"
+      },
+      {
+        "label": "What's In the Box",
+        "value": "Power Cable 1 x DisplayPort-DisplayPort cable – 1.80 m 1 x HDMI cable – 1.80 m 1 x USB Type-A to Type-B 5Gbps cable – 1.80 m"
+      }
+    ]
+  },
+  {
     "sku": "OP-RD09-16920",
     "name": "Dell 27 USB-C Hub Monitor - P2726HE, 68.6cm (27.0\")",
     "category": "monitors",
@@ -19215,137 +19195,6 @@
       {
         "label": "What's In the Box",
         "value": "Power cable\n1 x USB-C to C 5Gbps 100 W cable (1.80 m)"
-      }
-    ]
-  },
-  {
-    "sku": "OP-RD09-16043",
-    "name": "Alienware 27 Gaming Monitor - AW2725DM",
-    "category": "monitors",
-    "family": "Alienware",
-    "url": "https://cms.co.il/product/alienware-27-gaming-monitor-aw2725dm/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25656-600x678.png",
-    "inStock": false,
-    "rawSpec": "27' | 2560 x 1440 at 180Hz | Display Port, HDMI | 3Year",
-    "screen_size": "27",
-    "resolution_raw": "2560 x 1440 at 180Hz",
-    "resolution": "2560x1440",
-    "resolution_label": null,
-    "refresh_hz": 180,
-    "ports": [
-      "Display Port",
-      "HDMI"
-    ],
-    "touch": false,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "Display Area",
-        "value": "27\""
-      },
-      {
-        "label": "Aspect Ratio",
-        "value": "16:9"
-      },
-      {
-        "label": "Backlight Technology",
-        "value": "LED"
-      },
-      {
-        "label": "Antiglare",
-        "value": "YES"
-      },
-      {
-        "label": "Panel Type",
-        "value": "IPS"
-      },
-      {
-        "label": "Maximum  Resolution",
-        "value": "2560 x 1440 at 180Hz"
-      },
-      {
-        "label": "Viewing Angle",
-        "value": "178X178"
-      },
-      {
-        "label": "Contrast Ratio",
-        "value": "1,000:1"
-      },
-      {
-        "label": "Pixel Size",
-        "value": "0.2331 mm x 0.2331 mm"
-      },
-      {
-        "label": "Brightness",
-        "value": "400 cd/m²"
-      },
-      {
-        "label": "Response Time",
-        "value": "2ms GTG (Super Fast) 4ms GTG (Fast) 1ms GTG (Extreme Mode)"
-      },
-      {
-        "label": "Color Support",
-        "value": "95% DCI-P3 (CIE 1976)"
-      },
-      {
-        "label": "Internal Speakers",
-        "value": "No"
-      },
-      {
-        "label": "Optional Soundbar",
-        "value": "No"
-      },
-      {
-        "label": "Connectivity",
-        "value": "2 HDMI, 1 DisplayPort 1.4"
-      },
-      {
-        "label": "Height with stand",
-        "value": "51 cm"
-      },
-      {
-        "label": "Width",
-        "value": "61 cm"
-      },
-      {
-        "label": "Depth",
-        "value": "20 cm"
-      },
-      {
-        "label": "Height-adjustable",
-        "value": "YES"
-      },
-      {
-        "label": "Tilt",
-        "value": "YES"
-      },
-      {
-        "label": "Swivel",
-        "value": "YES"
-      },
-      {
-        "label": "Pivot",
-        "value": "YES"
-      },
-      {
-        "label": "VESA Mount",
-        "value": "YES"
-      },
-      {
-        "label": "Voltage Required",
-        "value": "100V AC to 240V AC"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "25 W"
-      },
-      {
-        "label": "Warranty",
-        "value": "3 Years"
-      },
-      {
-        "label": "What's In the Box",
-        "value": "Power Cable 1 x DisplayPort-DisplayPort cable – 1.80 m 1 x HDMI cable – 1.80 m 1 x USB Type-A to Type-B 5Gbps cable – 1.80 m"
       }
     ]
   },
@@ -20042,7 +19891,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-24-plus-usb-c-hub-monitor-p2425de-23-8-qhd-2k-hdmi-dp-type-c-rj45-height-pivot/",
     "image": "https://cms.co.il/wp-content/uploads/2024/09/P2425D-1.avif",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "24' | QHD 2560 x 1440 at 100 Hz | Display Port, RJ-45 | 3Year",
     "screen_size": "24",
     "resolution_raw": "QHD 2560 x 1440 at 100 Hz",
@@ -20334,7 +20183,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-27-plus-4k-monitor-s2725qs/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25405-600x516.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "27' | 4K 3840 x 2160 at 120 Hz | HDMI | 3Year",
     "screen_size": "27",
     "resolution_raw": "4K 3840 x 2160 at 120 Hz",
@@ -22442,7 +22291,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-34-plus-usb-c-hub-monitor-p3425we-34-1/",
     "image": "https://cms.co.il/wp-content/uploads/2024/07/P3425WE-600x393.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "34' | WQHD 3440 x 1440 at 100 Hz | Display Port, HDMI, USB 3 | 3Year",
     "screen_size": "34",
     "resolution_raw": "WQHD 3440 x 1440 at 100 Hz",
@@ -23836,9 +23685,9 @@
     "url": "https://cms.co.il/product/dell-32-plus-4k-qd-oled-monitor-s3225qc/",
     "image": "https://cms.co.il/wp-content/uploads/2025/11/L_25706-600x558.png",
     "inStock": false,
-    "rawSpec": "32' | 3840x2160 @120Hz | HDMI, USB-C | 3Year",
+    "rawSpec": "32' | 3840x2160 at 120Hz | HDMI, USB-C | 3Year",
     "screen_size": "32",
-    "resolution_raw": "3840x2160 @120Hz",
+    "resolution_raw": "3840x2160 at 120Hz",
     "resolution": "3840x2160",
     "resolution_label": null,
     "refresh_hz": 120,
@@ -23875,7 +23724,7 @@
       },
       {
         "label": "Maximum  Resolution",
-        "value": "3840×2160 @120Hz"
+        "value": "3840×2160 at 120Hz"
       },
       {
         "label": "Viewing Angle",
@@ -25667,7 +25516,7 @@
     "family": "Dell Pro Micro",
     "url": "https://cms.co.il/product/dell-pro-micro-qcm1250-4/",
     "image": "https://cms.co.il/wp-content/uploads/2025/12/desktop-qcm1250-micros-black-bestof-500-ng.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 5-235T | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-235T",
@@ -26341,7 +26190,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-19/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25303.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -26433,120 +26282,6 @@
       {
         "label": "הערות 3",
         "value": "Dell Optical Mouse-MS116/ Dell Multimedia Keyboard-KB216 – Hebrew (QWERTY) – Black"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "3Yr ProSupport and Next Business Day On-Site Service"
-      }
-    ]
-  },
-  {
-    "sku": "XP-RD33-16567",
-    "name": "Dell Tower Plus EBT2250",
-    "category": "desktops",
-    "family": "Dell Tower Plus",
-    "url": "https://cms.co.il/product/dell-tower-plus-ebt2250-4/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25686.png",
-    "inStock": false,
-    "rawSpec": "Ultra 7-265 | 1TB | 16GB | NVIDIA RTX 5060 | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra 7",
-    "cpu_model": "Ultra 7-265",
-    "ram_gb": 16,
-    "disk_gb": 1024,
-    "screen_size": null,
-    "gpu_type": "NVIDIA RTX 5060",
-    "os": "Windows 11 Pro",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "דגם",
-        "value": "Dell Tower Plus EBT2250 XP-RD33-16567"
-      },
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "מודל מכונה",
-        "value": "Mini Tower"
-      },
-      {
-        "label": "לוח אם",
-        "value": "Intel Z890"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel Core Ultra 7 265 processor (20-Core, 66MB Total Cache, 1.8GHz to 5.3GHz)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "16 GB DDR5, 2 x 8 GB, 5200 MT/s"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "64GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1TB M.2 PCIe NVMe Solid State Drive"
-      },
-      {
-        "label": "Wireless",
-        "value": "Intel Wi-Fi 7 BE200 (2×2) 802.11ax Wireless LAN and Bluetooth"
-      },
-      {
-        "label": "כרטיס גרפי",
-        "value": "NVIDIA GeForce RTX 5060 8GB GDDR7"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2x Stereo Audio"
-      },
-      {
-        "label": "RJ-45",
-        "value": "(1) Gigabit Ethernet"
-      },
-      {
-        "label": "Slots",
-        "value": "SD Card Reader (SD, SDHC, SDXC)"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro, English, Hebrew"
-      },
-      {
-        "label": "מארז",
-        "value": "Mini Tower"
-      },
-      {
-        "label": "הערות 1",
-        "value": "Dell Pro Wireless Keyboard and Mouse – KM5221W – Hebrew (QWERTY)"
-      },
-      {
-        "label": "הערות 2",
-        "value": "Front: (3) USB 3.2 Type-A Gen 1, (1) USB 3.2 Type-CGen 2 (no video/audio output), Headset jack, SD card slot"
-      },
-      {
-        "label": "הערות 3",
-        "value": "Rear: (4) USB 2.0 Type-A, (2) USB 3.2 Type-A Gen 1, (1) Thunderbolt4 (includes 4K video output), (1) HDMI (includes 4K video output"
-      },
-      {
-        "label": "הערות 4",
-        "value": "Graphite"
-      },
-      {
-        "label": "הערות 5",
-        "value": "McAfee Business Protection 1-year"
       },
       {
         "label": "משך האחריות",
@@ -28443,7 +28178,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-10/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25337.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265 | 1TB | 32GB | NVIDIA RTX 2000 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -28867,7 +28602,7 @@
     "family": "Alienware",
     "url": "https://cms.co.il/product/alienware-aurora-act1250-8/",
     "image": "https://cms.co.il/wp-content/uploads/2026/03/lienware-Aurora-ACT1250-600x631.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 9-285K | 1TB SSD + 2TB SSD | 64GB | Nvidia RTX 5070 Ti | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285K",
@@ -30223,7 +29958,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-13/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25339.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265K | 1TB | 32GB | NVIDIA RTX 4000 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265K",
@@ -31497,7 +31232,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-24-all-in-one-ec24250-4/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25476.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 23.8' | 3Year | Windows 11 Pro",
     "cpu_type": "i5",
     "cpu_model": "i5-1334U",
