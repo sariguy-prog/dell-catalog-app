@@ -5060,7 +5060,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-14-plus-pb14250-8/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25520-600x344.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-255U | 1TB | 32GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-255U",
