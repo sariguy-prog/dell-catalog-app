@@ -1614,7 +1614,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-14-plus-db14250-12/",
     "image": "https://cms.co.il/wp-content/uploads/2025/05/L_25161-600x443.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-256V | 512GB | 16GB | Intel Arc GPU | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-256V",
@@ -3138,7 +3138,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-16-plus-db16250-3/",
     "image": "https://cms.co.il/wp-content/uploads/2025/05/L_25294-600x448.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-256V | 512GB | 16GB | Intel Arc GPU | 16' | 3Year | Windows 11 Home",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-256V",
@@ -5060,7 +5060,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-14-plus-pb14250-8/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25520-600x344.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-255U | 1TB | 32GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-255U",
@@ -9828,7 +9828,7 @@
     "family": "Dell Pro Max Plus",
     "url": "https://cms.co.il/product/dell-pro-max-plus-16-mb16250-6/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25642.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265HX | 1TB | 32GB | RTX PRO 2000 Blackwell | 16' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265HX",
@@ -10640,7 +10640,7 @@
     "family": "Dell Pro Max Plus",
     "url": "https://cms.co.il/product/dell-pro-max-plus-18-mb18250-2/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25648.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 9-285HX | 1TB | 32GB | RTX PRO 3000 Blackwell | 18' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285HX",
@@ -12498,7 +12498,7 @@
     "family": "Dell Pro Max Premium",
     "url": "https://cms.co.il/product/dell-pro-max-premium-16-ma16250-3/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25632.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265H | 1TB | 64GB | RTX PRO 2000 Blackwell | 16' | Touch | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265H",
@@ -19385,120 +19385,7 @@
     ],
     "touch": false,
     "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "Display Area",
-        "value": "597.89mm"
-      },
-      {
-        "label": "Aspect Ratio",
-        "value": "16:9"
-      },
-      {
-        "label": "Backlight Technology",
-        "value": "LED"
-      },
-      {
-        "label": "Antiglare",
-        "value": "YES"
-      },
-      {
-        "label": "Panel Type",
-        "value": "IPS"
-      },
-      {
-        "label": "Maximum  Resolution",
-        "value": "4K 3840 x 2160 at 120 Hz"
-      },
-      {
-        "label": "Viewing Angle",
-        "value": "178"
-      },
-      {
-        "label": "Contrast Ratio",
-        "value": "1:1500"
-      },
-      {
-        "label": "Pixel Size",
-        "value": "0.1554 mm x 0.1554 mm"
-      },
-      {
-        "label": "Brightness",
-        "value": "350 cd/m²"
-      },
-      {
-        "label": "Response Time",
-        "value": "4ms GTG (Extreme Mode) 5ms GTG (Fast) 8ms GTG"
-      },
-      {
-        "label": "Color Support",
-        "value": "99% sRGB (CIE 1931)"
-      },
-      {
-        "label": "Internal Speakers",
-        "value": "YES"
-      },
-      {
-        "label": "Optional Soundbar",
-        "value": "No"
-      },
-      {
-        "label": "Connectivity",
-        "value": "1 USB-C 5Gbps upstream port (DisplayPort 1.4 Alt Mode, Power Delivery up to 65 W) 2 HDMI ports (HDCP 1.4 & 2.3) (Supports up to UHD 3840 x 2160, 120 Hz, FRL, HDR, VRR as per specified in HDMI 2.1)"
-      },
-      {
-        "label": "Security",
-        "value": "Security lock slot"
-      },
-      {
-        "label": "Height with stand",
-        "value": "453.3 mm"
-      },
-      {
-        "label": "Width",
-        "value": "609.9 mm"
-      },
-      {
-        "label": "Depth",
-        "value": "186.8 mm"
-      },
-      {
-        "label": "Height-adjustable",
-        "value": "YES"
-      },
-      {
-        "label": "Tilt",
-        "value": "YES"
-      },
-      {
-        "label": "Swivel",
-        "value": "YES"
-      },
-      {
-        "label": "Pivot",
-        "value": "YES"
-      },
-      {
-        "label": "VESA Mount",
-        "value": "Vesa 100"
-      },
-      {
-        "label": "Voltage Required",
-        "value": "00 to 240 VAC / 50 or 60 Hz ± 3Hz / 1.5 A"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "19W (typical) /29W (maximum)"
-      },
-      {
-        "label": "Warranty",
-        "value": "3 שנים באתר הלקוח"
-      },
-      {
-        "label": "What's In the Box",
-        "value": "Power cable 1 x USB-C to C 10Gbps 100 W cable – 1 m"
-      }
-    ]
+    "fullSpecs": []
   },
   {
     "sku": "OP-RD09-14748",
@@ -20230,136 +20117,7 @@
     ],
     "touch": false,
     "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "Size Inche",
-        "value": "27\""
-      },
-      {
-        "label": "Display Area",
-        "value": "27\""
-      },
-      {
-        "label": "Aspect Ratio",
-        "value": "16:9"
-      },
-      {
-        "label": "Backlight Technology",
-        "value": "LED"
-      },
-      {
-        "label": "Antiglare",
-        "value": "YES"
-      },
-      {
-        "label": "Panel Type",
-        "value": "IPS"
-      },
-      {
-        "label": "Maximum  Resolution",
-        "value": "2560 x 1440 at 100Hz"
-      },
-      {
-        "label": "Viewing Angle",
-        "value": "178° vertical / 178° horizontal"
-      },
-      {
-        "label": "Contrast Ratio",
-        "value": "1500:1"
-      },
-      {
-        "label": "Pixel Size",
-        "value": "0.2330 mm x 0.2330 mm"
-      },
-      {
-        "label": "Brightness",
-        "value": "350 cd/m² (typical)"
-      },
-      {
-        "label": "Response Time",
-        "value": "5 ms GTG (Fast) 8 ms GTG"
-      },
-      {
-        "label": "Color Support",
-        "value": "99% sRGB (CIE 1931)"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "4 Megapixel"
-      },
-      {
-        "label": "Internal Speakers",
-        "value": "YES"
-      },
-      {
-        "label": "Optional Soundbar",
-        "value": "No"
-      },
-      {
-        "label": "Connectivity",
-        "value": "2 USB Type-A 5Gbps downstream port\n1 USB Type-B 5Gbps upstream port\n1 USB-C 5Gbps upstream port\n1 USB Type-A 5Gbps downstream port with Battery Charging 1.2\n1 USB-C 5Gbps downstream port Power Delivery up to 15 W"
-      },
-      {
-        "label": "HDMI",
-        "value": "1 HDMI port/s (HDCP 1.4)"
-      },
-      {
-        "label": "Display",
-        "value": "1 DisplayPort 1.4 (HDCP 1.4) port/s 1 DisplayPort Out 1.4 port/s"
-      },
-      {
-        "label": "Security",
-        "value": "No"
-      },
-      {
-        "label": "Height with stand",
-        "value": "57 cm"
-      },
-      {
-        "label": "Width",
-        "value": "61 cm"
-      },
-      {
-        "label": "Depth",
-        "value": "19 cm"
-      },
-      {
-        "label": "Height-adjustable",
-        "value": "YES"
-      },
-      {
-        "label": "Tilt",
-        "value": "YES"
-      },
-      {
-        "label": "Swivel",
-        "value": "YES"
-      },
-      {
-        "label": "Pivot",
-        "value": "YES"
-      },
-      {
-        "label": "VESA Mount",
-        "value": "YES"
-      },
-      {
-        "label": "Voltage Required",
-        "value": "100V AC to 240V AC"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "20.90 W"
-      },
-      {
-        "label": "Warranty",
-        "value": "3 שנים באתר הלקוח"
-      },
-      {
-        "label": "What's In the Box",
-        "value": "Power cable 1 x DisplayPort-DisplayPort cable – 1.80 m 1 x USB Type A to Type B downstream cable 1.80 m 1 x USB-C to C 5Gbps 100 W cable 1.80 m"
-      }
-    ]
+    "fullSpecs": []
   },
   {
     "sku": "OP-RD09-16922",
@@ -26553,7 +26311,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-10/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25337.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 1TB | 32GB | NVIDIA RTX 2000 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -27095,7 +26853,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-16/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25338.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 2000 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285K",
@@ -29021,7 +28779,7 @@
     "family": "Alienware",
     "url": "https://cms.co.il/product/alienware-aurora-act1250-6/",
     "image": "https://cms.co.il/wp-content/uploads/2026/03/lienware-Aurora-ACT1250-600x631.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 9-285K | 1TB SSD + 2TB SSD | 64GB | NVIDIA RTX 5080 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285K",
