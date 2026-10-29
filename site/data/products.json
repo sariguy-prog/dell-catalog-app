@@ -1,541 +1,5 @@
 [
   {
-    "sku": "LT-RD33-16991",
-    "name": "Dell Pro 15 Essential PV15250",
-    "category": "laptops",
-    "family": "Dell Pro",
-    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-9/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
-    "inStock": false,
-    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
-    "cpu_type": "i5",
-    "cpu_model": "i5-1334U",
-    "ram_gb": 16,
-    "disk_gb": 512,
-    "screen_size": "15.6",
-    "gpu_type": "Intel Graphics",
-    "os": "Ubuntu",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Carbon Black"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel(R) Core(TM) i5-1334U"
-      },
-      {
-        "label": "מהירות",
-        "value": "up to 4.60 GHz"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
-      },
-      {
-        "label": "מהירות זיכרון",
-        "value": "4400 MHz"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "16GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "512GB M.2 PCIe NVMe Solid State Drive"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
-      },
-      {
-        "label": "גודל",
-        "value": "15.6\""
-      },
-      {
-        "label": "רזולוציה",
-        "value": "FHD+ (1920 x 1200)"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "Integrated FHD Webcam with Dual Digital Microphones"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Integrated Intel(R) graphics for Intel(R)"
-      },
-      {
-        "label": "כרטיס קול",
-        "value": "Realtek ALC3254"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
-      },
-      {
-        "label": "מיקרופון מובנה",
-        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
-      },
-      {
-        "label": "USB",
-        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
-      },
-      {
-        "label": "RJ-45",
-        "value": "NO"
-      },
-      {
-        "label": "HDMI",
-        "value": "HDMI v1.4"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Ubuntu 22.04 LTS"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting Weight: 1.63kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3-Cell Battery, 41WHr (Integrated)"
-      },
-      {
-        "label": "מקלדת",
-        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
-      }
-    ]
-  },
-  {
-    "sku": "LT-RD33-16936",
-    "name": "Dell Pro 15 Essential PV15250",
-    "category": "laptops",
-    "family": "Dell Pro",
-    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-11/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
-    "inStock": false,
-    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
-    "cpu_type": "i5",
-    "cpu_model": "i5-1334U",
-    "ram_gb": 16,
-    "disk_gb": 512,
-    "screen_size": "15.6",
-    "gpu_type": "Intel Graphics",
-    "os": "Ubuntu",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Carbon Black"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel(R) Core(TM) i5-1334U"
-      },
-      {
-        "label": "מהירות",
-        "value": "up to 4.60 GHz"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
-      },
-      {
-        "label": "מהירות זיכרון",
-        "value": "4400 MHz"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "16GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "512GB M.2 PCIe NVMe Solid State Drive"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
-      },
-      {
-        "label": "גודל",
-        "value": "15.6\""
-      },
-      {
-        "label": "רזולוציה",
-        "value": "FHD+ (1920 x 1200)"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "Integrated FHD Webcam with Dual Digital Microphones"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Integrated Intel(R) graphics for Intel(R)"
-      },
-      {
-        "label": "כרטיס קול",
-        "value": "Realtek ALC3254"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
-      },
-      {
-        "label": "מיקרופון מובנה",
-        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
-      },
-      {
-        "label": "USB",
-        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
-      },
-      {
-        "label": "RJ-45",
-        "value": "NO"
-      },
-      {
-        "label": "HDMI",
-        "value": "HDMI v1.4"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Ubuntu 22.04 LTS"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting Weight: 1.63kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3-Cell Battery, 41WHr (Integrated)"
-      },
-      {
-        "label": "מקלדת",
-        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
-      }
-    ]
-  },
-  {
-    "sku": "LT-RD33-16990",
-    "name": "Dell Pro 15 Essential PV15250",
-    "category": "laptops",
-    "family": "Dell Pro",
-    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-10/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
-    "inStock": false,
-    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Windows 11 Home",
-    "cpu_type": "i5",
-    "cpu_model": "i5-1334U",
-    "ram_gb": 16,
-    "disk_gb": 512,
-    "screen_size": "15.6",
-    "gpu_type": "Intel Graphics",
-    "os": "Windows 11 Home",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Carbon Black"
-      },
-      {
-        "label": "מעבד",
-        "value": "13th Generation Intel(R) Core(TM) i5-1334U"
-      },
-      {
-        "label": "מהירות",
-        "value": "up to 4.60 GHz"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
-      },
-      {
-        "label": "מהירות זיכרון",
-        "value": "4400 MHz"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "16GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "512GB M.2 PCIe NVMe Solid State Drive"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
-      },
-      {
-        "label": "גודל",
-        "value": "15.6\""
-      },
-      {
-        "label": "רזולוציה",
-        "value": "FHD+ (1920 x 1200)"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "Integrated FHD Webcam with Dual Digital Microphones"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Integrated Intel(R) graphics for Intel(R)"
-      },
-      {
-        "label": "כרטיס קול",
-        "value": "Realtek ALC3254"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
-      },
-      {
-        "label": "מיקרופון מובנה",
-        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
-      },
-      {
-        "label": "USB",
-        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
-      },
-      {
-        "label": "RJ-45",
-        "value": "NO"
-      },
-      {
-        "label": "HDMI",
-        "value": "HDMI v1.4"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Home"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting Weight: 1.63kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3-Cell Battery, 41WHr (Integrated)"
-      },
-      {
-        "label": "מקלדת",
-        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
-      }
-    ]
-  },
-  {
-    "sku": "LT-RD33-16993",
-    "name": "Dell Pro 15 Essential PV15250",
-    "category": "laptops",
-    "family": "Dell Pro",
-    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-2/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/06/PV15250-Carbon-Black-Plastic-1-600x352.png",
-    "inStock": false,
-    "rawSpec": "i7-1355U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
-    "cpu_type": "i7",
-    "cpu_model": "i7-1355U",
-    "ram_gb": 16,
-    "disk_gb": 512,
-    "screen_size": "15.6",
-    "gpu_type": "Intel Graphics",
-    "os": "Ubuntu",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Carbon Black"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel(R) Core(TM) i7-1355U"
-      },
-      {
-        "label": "מהירות",
-        "value": "up to 5.00 GHz"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "16 GB, 1 x 16 GB, DDR5, 5200 MT/s"
-      },
-      {
-        "label": "מהירות זיכרון",
-        "value": "DDR5 5200MHz"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "16GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "512GB M.2 PCIe NVMe Solid State Drive"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
-      },
-      {
-        "label": "גודל",
-        "value": "15.6\""
-      },
-      {
-        "label": "רזולוציה",
-        "value": "FHD+ (1920 x 1200)"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "Integrated FHD Webcam with Dual Digital Microphones"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Integrated Intel(R) graphics for Intel(R)"
-      },
-      {
-        "label": "כרטיס קול",
-        "value": "Realtek ALC3254"
-      },
-      {
-        "label": "רמקולים",
-        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
-      },
-      {
-        "label": "מיקרופון מובנה",
-        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
-      },
-      {
-        "label": "USB",
-        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
-      },
-      {
-        "label": "RJ-45",
-        "value": "NO"
-      },
-      {
-        "label": "HDMI",
-        "value": "HDMI v1.4"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Ubuntu 22.04 LTS"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting Weight: 1.63kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "4-Cell Battery, 54WHr (Integrated)"
-      },
-      {
-        "label": "מקלדת",
-        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
-      }
-    ]
-  },
-  {
     "sku": "LT-RD33-16931",
     "name": "Dell Pro 14 Essential PV14250",
     "category": "laptops",
@@ -792,6 +256,274 @@
       {
         "label": "סוללה",
         "value": "4-Cell Battery, 54WHr (Integrated)"
+      },
+      {
+        "label": "מקלדת",
+        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
+    "sku": "LT-RD33-17294",
+    "name": "Dell Pro 15 Essential PV15250",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-%d7%94%d7%a2%d7%aa%d7%a7/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
+    "inStock": true,
+    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
+    "cpu_type": "i5",
+    "cpu_model": "i5-1334U",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "15.6",
+    "gpu_type": "Intel Graphics",
+    "os": "Ubuntu",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Carbon Black"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) i5-1334U"
+      },
+      {
+        "label": "מהירות",
+        "value": "up to 4.60 GHz"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
+      },
+      {
+        "label": "מהירות זיכרון",
+        "value": "4400 MHz"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "16GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512GB M.2 PCIe NVMe Solid State Drive"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
+      },
+      {
+        "label": "גודל",
+        "value": "15.6\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "FHD+ (1920 x 1200)"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "Integrated FHD Webcam with Dual Digital Microphones"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Integrated Intel(R) graphics for Intel(R)"
+      },
+      {
+        "label": "כרטיס קול",
+        "value": "Realtek ALC3254"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
+      },
+      {
+        "label": "USB",
+        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
+      },
+      {
+        "label": "RJ-45",
+        "value": "NO"
+      },
+      {
+        "label": "HDMI",
+        "value": "HDMI v1.4"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Ubuntu 22.04 LTS"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting Weight: 1.63kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-Cell Battery, 41WHr (Integrated)"
+      },
+      {
+        "label": "מקלדת",
+        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
+    "sku": "LT-RD33-17230",
+    "name": "Dell Pro 15 Essential PV15250",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-3/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
+    "inStock": true,
+    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Ubuntu",
+    "cpu_type": "i5",
+    "cpu_model": "i5-1334U",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "15.6",
+    "gpu_type": "Intel Graphics",
+    "os": "Ubuntu",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Carbon Black"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) i5-1334U"
+      },
+      {
+        "label": "מהירות",
+        "value": "up to 4.60 GHz"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
+      },
+      {
+        "label": "מהירות זיכרון",
+        "value": "4400 MHz"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "16GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512GB M.2 PCIe NVMe Solid State Drive"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
+      },
+      {
+        "label": "גודל",
+        "value": "15.6\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "FHD+ (1920 x 1200)"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "Integrated FHD Webcam with Dual Digital Microphones"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Integrated Intel(R) graphics for Intel(R)"
+      },
+      {
+        "label": "כרטיס קול",
+        "value": "Realtek ALC3254"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
+      },
+      {
+        "label": "USB",
+        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
+      },
+      {
+        "label": "RJ-45",
+        "value": "NO"
+      },
+      {
+        "label": "HDMI",
+        "value": "HDMI v1.4"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Ubuntu 22.04 LTS"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting Weight: 1.63kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-Cell Battery, 41WHr (Integrated)"
       },
       {
         "label": "מקלדת",
@@ -1356,6 +1088,140 @@
     ]
   },
   {
+    "sku": "LT-RD33-17295",
+    "name": "Dell Pro 15 Essential PV15250",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-5/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/04/notebook-pv15250-nt-laptop-bk-plastic-gallery-3-600x352.jpg",
+    "inStock": true,
+    "rawSpec": "i5-1334U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Windows 11 Pro",
+    "cpu_type": "i5",
+    "cpu_model": "i5-1334U",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "15.6",
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Carbon Black"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) i5-1334U"
+      },
+      {
+        "label": "מהירות",
+        "value": "up to 4.60 GHz"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16GB DDR5, 1x16GB, at 4400 MT/s"
+      },
+      {
+        "label": "מהירות זיכרון",
+        "value": "4400 MHz"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "16GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512GB M.2 PCIe NVMe Solid State Drive"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
+      },
+      {
+        "label": "גודל",
+        "value": "15.6\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "FHD+ (1920 x 1200)"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "Integrated FHD Webcam with Dual Digital Microphones"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Integrated Intel(R) graphics for Intel(R)"
+      },
+      {
+        "label": "כרטיס קול",
+        "value": "Realtek ALC3254"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
+      },
+      {
+        "label": "USB",
+        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
+      },
+      {
+        "label": "RJ-45",
+        "value": "NO"
+      },
+      {
+        "label": "HDMI",
+        "value": "HDMI v1.4"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting Weight: 1.63kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-Cell Battery, 41WHr (Integrated)"
+      },
+      {
+        "label": "מקלדת",
+        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
     "sku": "LT-RD33-16926",
     "name": "Dell Pro 16 PC16250",
     "category": "laptops",
@@ -1474,6 +1340,140 @@
       {
         "label": "מקלדת מוארת",
         "value": "Hebrew backlit Copilot key keyboard with numeric keypad"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
+    "sku": "LT-RD33-17231",
+    "name": "Dell Pro 15 Essential PV15250",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-15-essential-pv15250-4/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/06/PV15250-Carbon-Black-Plastic-1-600x352.png",
+    "inStock": true,
+    "rawSpec": "i7-1355U | 512GB | 16GB | Intel Graphics | 15.6' | 3Year | Windows 11 Home",
+    "cpu_type": "i7",
+    "cpu_model": "i7-1355U",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "15.6",
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Home",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Carbon Black"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) i7-1355U"
+      },
+      {
+        "label": "מהירות",
+        "value": "up to 5.00 GHz"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16 GB, 1 x 16 GB, DDR5, 5200 MT/s"
+      },
+      {
+        "label": "מהירות זיכרון",
+        "value": "DDR5 5200MHz"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "16GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512GB M.2 PCIe NVMe Solid State Drive"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "15.6 inch FHD (1920 x 1080) 120Hz 250 nits WVA Anti- Glare LED Backlit Narrow Border Display"
+      },
+      {
+        "label": "גודל",
+        "value": "15.6\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "FHD+ (1920 x 1200)"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "Integrated FHD Webcam with Dual Digital Microphones"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Realtek Wi-Fi 6 RTL8852BE, 2×2, 802.11ax, MU-MIMO, Bluetooth(R) wireless card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Integrated Intel(R) graphics for Intel(R)"
+      },
+      {
+        "label": "כרטיס קול",
+        "value": "Realtek ALC3254"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Waves MaxxAudio® Pro audio output processing"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones with Intelligo input audio processing"
+      },
+      {
+        "label": "USB",
+        "value": "1 USB 3.2 Gen 1 Type-A port\n1 USB 3.2 Gen 1 Type-C data only\n1 USB 2.0 port\n1 Global Headset jack\n1 SD 3.0 card slot"
+      },
+      {
+        "label": "RJ-45",
+        "value": "NO"
+      },
+      {
+        "label": "HDMI",
+        "value": "HDMI v1.4"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Home"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting Weight: 1.63kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "4-Cell Battery, 54WHr (Integrated)"
+      },
+      {
+        "label": "מקלדת",
+        "value": "Internal Hebrew Qwerty Non Backlit Keyboard"
       },
       {
         "label": "משך האחריות",
@@ -4818,7 +4818,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260-2/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7 355 | 512GB | 16GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7 355",
     "cpu_model": "Ultra 7 355",
@@ -13692,7 +13692,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-precision-7-14-pw714260-4/",
     "image": "https://cms.co.il/wp-content/uploads/2026/06/pw714260-600x452.jpeg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 9-386H | 1TB | 64GB | RTX PRO 2000 Blackwell | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-386H",
@@ -21038,7 +21038,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-p-27-usb-c-hub-webcam-monitor-p2726dev/",
     "image": "https://cms.co.il/wp-content/uploads/2026/03/p2726dev-600x579.avif",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "27' | 2560 x 1440 at 100Hz | Display Port, HDMI, RJ-45, USB-C | 3Year",
     "screen_size": "27",
     "resolution_raw": "2560 x 1440 at 100Hz",
@@ -27238,7 +27238,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-28/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25333.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265 | 1TB | 32GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -30441,7 +30441,7 @@
     "url": "https://cms.co.il/product/dell-tower-plus-ebt2250-7/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25687.png",
     "inStock": true,
-    "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 5080 | 3Year | Windows 11 Pro",
+    "rawSpec": "Ultra 9-285K | 2X1TB | 32GB | NVIDIA RTX 5080 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285K",
     "ram_gb": 32,
