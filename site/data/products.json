@@ -28624,7 +28624,7 @@
     "family": "Dell Pro Precision",
     "url": "https://cms.co.il/product/dell-pro-precision-7-t1-pw7t1260-6/",
     "image": "https://cms.co.il/wp-content/uploads/2026/05/ChatGPT-Image-May-12-2026-05_11_47-PM-600x637.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 9-285 | 1TB | 32GB | NVIDIA RTX 5060 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285",
