@@ -1614,7 +1614,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-14-plus-db14250-2/",
     "image": "https://cms.co.il/wp-content/uploads/2025/05/L_25161-600x443.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-256V | 512GB | 16GB | Intel Arc GPU | 14' | 3Year | Windows 11 Home",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-256V",
@@ -2124,13 +2124,155 @@
     ]
   },
   {
+    "sku": "LT-RD33-17342",
+    "name": "Dell Pro 3 16 P316260",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-3-16-p316260-2/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/11/P314260-600x353-1.jpg",
+    "inStock": false,
+    "rawSpec": "Ultra 5-332 | 512GB | 16GB | Intel Graphics | 16' | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 5",
+    "cpu_model": "Ultra 5-332",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "16",
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "דגם",
+        "value": "Dell Pro 3 16 P316260 LT-RD33-17342"
+      },
+      {
+        "label": "צבע",
+        "value": "Graphite"
+      },
+      {
+        "label": "מעבד",
+        "value": "Series 3 Intel(R) Core(TM) Ultra 5 332 vPro(R) (6 cores, up to 4.4 GHz, 46 TOPS NPU)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16 GB: 1 x 16 GB, DDR5, 5600 MT/s, single channel"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "1"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "64GB"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "Fingerprint Reader"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "16\" WUXGA (1920×1200), Non-touch, 400nit, 62.5% sRGB, Anti-Glare, FHD+IR Cam"
+      },
+      {
+        "label": "גודל",
+        "value": "16\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1920×1200"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "FHD RGB HDR + IR Camera, 1080p at 30 fps, Presence Detection, TNR, Camera Shutter, Microphone"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel(R) Wi-Fi 6E AX211, Qualified against Bluetooth(R) Core 5.4 wireless Card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel(R) Wi-Fi 6E AX211, Qualified against Bluetooth(R) Core 5.4 wireless Card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Intel Graphics"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Realtek"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones"
+      },
+      {
+        "label": "USB",
+        "value": "2 x Type-C Thunderbolt 4/USB4 (40 Gbps) port with Power Delivery and DisplayPort 2.1\n1 x Type-A USB 3.2 Gen1 (5 Gbps)\n1 x Type-A USB 3.2 Gen1 (5 Gbps) with PowerShare"
+      },
+      {
+        "label": "HDMI",
+        "value": "1 x HDMI 2.1"
+      },
+      {
+        "label": "RJ-45",
+        "value": "1 x RJ45 Ethernet port (1 Gbps)"
+      },
+      {
+        "label": "Audio port",
+        "value": "1 x Global headset port"
+      },
+      {
+        "label": "נעילה",
+        "value": "1 x Kensington Wedge Shaped Lock Slot"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro Eng"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting at: 1.91kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-cell, 45 Wh, ExpressCharge Boost capable battery, 1-yr limited hardware warranty"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Hebrew standard backlit keyboard with numeric keypad"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      },
+      {
+        "label": "סינון תכונות",
+        "value": "RJ-45, קורא טביעת אצבע"
+      }
+    ]
+  },
+  {
     "sku": "LT-RD33-17251",
     "name": "Dell Pro 3 14 P314260",
     "category": "laptops",
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260-3/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 5-332 | 512GB | 16GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-332",
@@ -3138,7 +3280,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-14-plus-2in1-db04250-8/",
     "image": "https://cms.co.il/wp-content/uploads/2025/05/L_25164-600x421.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 5-226V | 512GB | 16GB | Intel Arc GPU | 14' | Touch | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-226V",
@@ -3486,6 +3628,152 @@
     ]
   },
   {
+    "sku": "LT-RD33-17343",
+    "name": "Dell Pro 3 16 P316260",
+    "category": "laptops",
+    "family": "Dell Pro",
+    "url": "https://cms.co.il/product/dell-pro-3-16-p316260/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/11/P314260-600x353-1.jpg",
+    "inStock": false,
+    "rawSpec": "Ultra 5-332 | 512GB | 16GB | Intel Graphics | 16' | 3Year | 4G | Windows 11 Pro",
+    "cpu_type": "Ultra 5",
+    "cpu_model": "Ultra 5-332",
+    "ram_gb": 16,
+    "disk_gb": 512,
+    "screen_size": "16",
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "דגם",
+        "value": "Dell Pro 3 16 P316260 LT-RD33-17343"
+      },
+      {
+        "label": "צבע",
+        "value": "Graphite"
+      },
+      {
+        "label": "מעבד",
+        "value": "Series 3 Intel(R) Core(TM) Ultra 5 332 vPro(R) (6 cores, up to 4.4 GHz, 46 TOPS NPU)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16 GB: 1 x 16 GB, DDR5, 5600 MT/s, single channel"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "1"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "64GB"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "Fingerprint Reader"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "512 GB SSD"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "16\" WUXGA (1920×1200), Non-touch, 400nit, 62.5% sRGB, Anti-Glare, FHD+IR Cam"
+      },
+      {
+        "label": "גודל",
+        "value": "16\""
+      },
+      {
+        "label": "רזולוציה",
+        "value": "1920×1200"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "FHD RGB HDR + IR Camera, 1080p at 30 fps, Presence Detection, TNR, Camera Shutter, Microphone"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel(R) Wi-Fi 6E AX211, Qualified against Bluetooth(R) Core 5.4 wireless Card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel(R) Wi-Fi 6E AX211, Qualified against Bluetooth(R) Core 5.4 wireless Card"
+      },
+      {
+        "label": "מודם סלולרי",
+        "value": "4G LTE Qualcomm(R) Snapdragon(TM) X12 Global LTE-Advanced (DW5826e-m), eSIM capable"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Intel Graphics"
+      },
+      {
+        "label": "רמקולים",
+        "value": "2 x 2W Speakers, Realtek"
+      },
+      {
+        "label": "מיקרופון מובנה",
+        "value": "2 x Noise Canceling Microphones"
+      },
+      {
+        "label": "USB",
+        "value": "2 x Type-C Thunderbolt 4/USB4 (40 Gbps) port with Power Delivery and DisplayPort 2.1\n1 x Type-A USB 3.2 Gen1 (5 Gbps)\n1 x Type-A USB 3.2 Gen1 (5 Gbps) with PowerShare"
+      },
+      {
+        "label": "HDMI",
+        "value": "1 x HDMI 2.1"
+      },
+      {
+        "label": "RJ-45",
+        "value": "1 x RJ45 Ethernet port (1 Gbps)"
+      },
+      {
+        "label": "Audio port",
+        "value": "1 x Global headset port"
+      },
+      {
+        "label": "נעילה",
+        "value": "1 x Kensington Wedge Shaped Lock Slot"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro Eng"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting at: 1.91kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3-cell, 45 Wh, ExpressCharge Boost capable battery, 1-yr limited hardware warranty"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Hebrew standard backlit keyboard with numeric keypad"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      },
+      {
+        "label": "סינון תכונות",
+        "value": "RJ-45, קורא טביעת אצבע"
+      }
+    ]
+  },
+  {
     "sku": "LT-RD33-16884",
     "name": "Dell Pro 14 Plus PB14250",
     "category": "laptops",
@@ -3626,7 +3914,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260-4/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 5-332 | 512GB | 16GB | Intel Graphics | 14' | 3Year | 4G | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-332",
@@ -4712,7 +5000,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260-2/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-355 | 512GB | 16GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-355",
@@ -5226,13 +5514,13 @@
     ]
   },
   {
-    "sku": "AL-RD33-17062-1",
+    "sku": "AL-RD33-17285",
     "name": "Alienware 15 DA15260",
     "category": "laptops",
     "family": "Alienware",
     "url": "https://cms.co.il/product/alienware-15-da15260-4/",
     "image": "https://cms.co.il/wp-content/uploads/2026/06/da15260-600x589.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Core 7-240H | 512GB | 16GB | NVIDIA RTX 4050 | 15.3' | 3Year | Windows 11 Pro",
     "cpu_type": "Core 7",
     "cpu_model": "Core 7-240H",
@@ -5350,7 +5638,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260-6/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-355 | 512GB | 16GB | Intel Graphics | 14' | 3Year | 4G | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-355",
@@ -6118,7 +6406,7 @@
     "family": "Alienware",
     "url": "https://cms.co.il/product/alienware-15-da15260-2/",
     "image": "https://cms.co.il/wp-content/uploads/2026/06/da15260-1-600x589.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Core 7-240H | 1TB | 32GB | NVIDIA RTX 5050 | 15.3' | 3Year | Windows 11 Pro",
     "cpu_type": "Core 7",
     "cpu_model": "Core 7-240H",
@@ -6696,7 +6984,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-3-14-p314260/",
     "image": "https://cms.co.il/wp-content/uploads/2026/10/P314260-600x353.jpg",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-355 | 1TB | 32GB | Intel Graphics | 14' | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-355",
@@ -7942,6 +8230,116 @@
     ]
   },
   {
+    "sku": "PM-BL05-16905",
+    "name": "Dell Pro Max Premium 14 MA14250",
+    "category": "laptops",
+    "family": "Dell Pro Max Premium",
+    "url": "https://cms.co.il/product/dell-pro-max-premium-14-ma14250-6/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25628.png",
+    "inStock": false,
+    "rawSpec": "Ultra 7-265H | 1TB | 32GB | RTX PRO 2000 Blackwell | 14' | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 7",
+    "cpu_model": "Ultra 7-265H",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": "14",
+    "gpu_type": "RTX PRO 2000 Blackwell",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "יצרן",
+        "value": "Dell Pro Max Premium 14 MA14250 PM-BL05-16905"
+      },
+      {
+        "label": "צבע",
+        "value": "Magnetite"
+      },
+      {
+        "label": "מודל מכונה",
+        "value": "MA14250"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel Core Ultra 7 265H, vPro Enterprise (13 TOPS NPU, 16 cores, 16 threads, up to 5.30 GHz, 45W)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "32GB LPDDR5x 8400 MT/s"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1TB Performance SSD Gen4, SED Ready,TLC"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "14\", Non-Touch, FHD+ 1920 x 1200, 60Hz, 400 Nit, 100% sRGB, Anti- Glare, 8MP RGB + IR"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "8MP HDR + IR UPD Camera with ExpressSign-In + Intelligent Privacy Ready,"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel(R) Wi-Fi 7 BE201, 2×2, 802.11be, MU-MIMO, Bluetooth wireless card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel(R) Wi-Fi 7 BE201, 2×2, 802.11be, MU-MIMO, Bluetooth wireless card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "NVIDIA RTX PRO 2000 Blackwell 8GB GDDR7"
+      },
+      {
+        "label": "רמקולים",
+        "value": "Stereo woofer 2.5 W x 2 and stereo tweeter 2.5 W x 2 = 10 W total peak, Dolby Atmos"
+      },
+      {
+        "label": "USB",
+        "value": "2 x USB Type-C Thunderbolt™ 5/2 x USB Type-C Thunderbolt™ 4/1 x global headset port"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro, English, Hebrew"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting at 1.61Kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "4 cell, 72Whr, ExpressCharge Capable, standard battery/3-years Warranty"
+      },
+      {
+        "label": "תוספות",
+        "value": "Dell Adapter USB-C to USB-A/HDMI Magnetite"
+      },
+      {
+        "label": "הערות 1",
+        "value": "130W AC adapter, USB Type C"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "Yes"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Hebrew battery-saving mini LED backlit Copilot hotkey zero-lattice keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      }
+    ]
+  },
+  {
     "sku": "PM-RD33-16943",
     "name": "Dell Pro Max 16 MC16250",
     "category": "laptops",
@@ -8324,7 +8722,7 @@
     ]
   },
   {
-    "sku": "AL-RD33-16883-1",
+    "sku": "AL-RD33-17262",
     "name": "Alienware 16 Aurora AC16250",
     "category": "laptops",
     "family": "Alienware",
@@ -9316,6 +9714,116 @@
     ]
   },
   {
+    "sku": "XP-RD33-16940",
+    "name": "XPS 14 DA14260",
+    "category": "laptops",
+    "family": "XPS",
+    "url": "https://cms.co.il/product/xps-14-da14260-%d7%94%d7%a2%d7%aa%d7%a7/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/03/XPS-14-DA14260-600x400.png",
+    "inStock": false,
+    "rawSpec": "Ultra X7-358H | 1TB | 32GB | Intel Arc GPU | 14' | Touch | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra X7",
+    "cpu_model": "Ultra X7-358H",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": "14",
+    "gpu_type": "Intel Arc GPU",
+    "os": "Windows 11 Pro",
+    "touch": true,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "דגם",
+        "value": "XPS 14 DA14260 XP-RD33-17291"
+      },
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Graphite"
+      },
+      {
+        "label": "מעבד",
+        "value": "Series 3 Intel(R) Core(TM) Ultra X7 Processor 358H (16 Core, 18MB Cache, up to 4.8 GHz)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "32GB LPDDR5x Dual Channel at 9600 MT/s"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "32GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1 TB, M.2, PCIe NVMe, SSD"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "14.0\", Touch, 2.8K, 20-120Hz, OLED, 400 nits"
+      },
+      {
+        "label": "מסך מגע",
+        "value": "Touch"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "8MP/4K HDR webcam"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Intel(R) Arc(TM) graphics"
+      },
+      {
+        "label": "USB",
+        "value": "3x Thunderbolt4 (USB Type-C) with DisplayPort 2.1 and Power Delivery\nKensington lock supported via USB Type-C ports\nUniversal audio jack"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro, English, Hebrew"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting weight: 1.36 kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3Cell, 70Whr"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "ללא"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Graphite Backlit Hebrew Keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
+      }
+    ]
+  },
+  {
     "sku": "XP-RD33-16995",
     "name": "XPS 14 DA14260",
     "category": "laptops",
@@ -9662,116 +10170,6 @@
     ]
   },
   {
-    "sku": "XP-RD33-17292",
-    "name": "XPS 16 DA16260",
-    "category": "laptops",
-    "family": "XPS",
-    "url": "https://cms.co.il/product/xps-16-da16260-7/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/03/XPS-16-DA16260-1-600x400.png",
-    "inStock": true,
-    "rawSpec": "Ultra X7-358H | 1TB | 32GB | Intel Arc GPU | 16' | Touch | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra X7",
-    "cpu_model": "Ultra X7-358H",
-    "ram_gb": 32,
-    "disk_gb": 1024,
-    "screen_size": "16",
-    "gpu_type": "Intel Arc GPU",
-    "os": "Windows 11 Pro",
-    "touch": true,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "דגם",
-        "value": "XPS 16 DA16260 XP-RD33-16942"
-      },
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Graphite"
-      },
-      {
-        "label": "מעבד",
-        "value": "Series 3 Intel(R) Core(TM) Ultra X7 Processor 358H (16 Core, 18MB Cache, up to 4.8 GHz)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "32GB LPDDR5x Dual Channel at 9600 MT/s"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "32GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1 TB, M.2, PCIe NVMe, SSD"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "16.0\", Touch, 3.2K, 20-120Hz, OLED, 400 nits"
-      },
-      {
-        "label": "מסך מגע",
-        "value": "Touch"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "8MP/4K HDR webcam"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Intel(R) Arc(TM) graphics"
-      },
-      {
-        "label": "USB",
-        "value": "3x Thunderbolt 4 (USB Type-C ) with DisplayPort 2.1 and Power Delivery\nKensington lock supported via USB Type-C ports\nUniversal audio jack"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro, English, Hebrew"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting weight: 1.65 kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3Cell, 70Whr"
-      },
-      {
-        "label": "קורא טביעת אצבע",
-        "value": "ללא"
-      },
-      {
-        "label": "מקלדת מוארת",
-        "value": "Graphite Backlit Hebrew Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "3Yr ProSupport and Next Business Day On-Site Service"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
-      }
-    ]
-  },
-  {
     "sku": "XP-RD33-16998",
     "name": "XPS 16 DA16260",
     "category": "laptops",
@@ -10000,116 +10398,6 @@
       {
         "label": "סוג האחריות",
         "value": "3Yr ProSupport and Next Business Day On-Site Service"
-      }
-    ]
-  },
-  {
-    "sku": "XP-RD33-16940",
-    "name": "XPS 14 DA14260",
-    "category": "laptops",
-    "family": "XPS",
-    "url": "https://cms.co.il/product/xps-14-da14260-%d7%94%d7%a2%d7%aa%d7%a7/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/03/XPS-14-DA14260-600x400.png",
-    "inStock": false,
-    "rawSpec": "Ultra X7-358H | 1TB | 32GB | Intel Arc GPU | 14' | Touch | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra X7",
-    "cpu_model": "Ultra X7-358H",
-    "ram_gb": 32,
-    "disk_gb": 1024,
-    "screen_size": "14",
-    "gpu_type": "Intel Arc GPU",
-    "os": "Windows 11 Pro",
-    "touch": true,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "דגם",
-        "value": "XPS 14 DA14260 XP-RD33-17291"
-      },
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "צבע",
-        "value": "Graphite"
-      },
-      {
-        "label": "מעבד",
-        "value": "Series 3 Intel(R) Core(TM) Ultra X7 Processor 358H (16 Core, 18MB Cache, up to 4.8 GHz)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "32GB LPDDR5x Dual Channel at 9600 MT/s"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "32GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1 TB, M.2, PCIe NVMe, SSD"
-      },
-      {
-        "label": "סוג מסך",
-        "value": "14.0\", Touch, 2.8K, 20-120Hz, OLED, 400 nits"
-      },
-      {
-        "label": "מסך מגע",
-        "value": "Touch"
-      },
-      {
-        "label": "מצלמה קדמית",
-        "value": "8MP/4K HDR webcam"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
-      },
-      {
-        "label": "Wireless",
-        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "Intel(R) Arc(TM) graphics"
-      },
-      {
-        "label": "USB",
-        "value": "3x Thunderbolt4 (USB Type-C) with DisplayPort 2.1 and Power Delivery\nKensington lock supported via USB Type-C ports\nUniversal audio jack"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro, English, Hebrew"
-      },
-      {
-        "label": "משקל",
-        "value": "Starting weight: 1.36 kg"
-      },
-      {
-        "label": "סוללה",
-        "value": "3Cell, 70Whr"
-      },
-      {
-        "label": "קורא טביעת אצבע",
-        "value": "ללא"
-      },
-      {
-        "label": "מקלדת מוארת",
-        "value": "Graphite Backlit Hebrew Keyboard"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "3Yr ProSupport and Next Business Day On-Site Service"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
       }
     ]
   },
@@ -10488,6 +10776,116 @@
       {
         "label": "סוג האחריות",
         "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      }
+    ]
+  },
+  {
+    "sku": "XP-RD33-17292",
+    "name": "XPS 16 DA16260",
+    "category": "laptops",
+    "family": "XPS",
+    "url": "https://cms.co.il/product/xps-16-da16260-7/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/03/XPS-16-DA16260-1-600x400.png",
+    "inStock": true,
+    "rawSpec": "Ultra X7-358H | 1TB | 32GB | Intel Arc GPU | 16' | Touch | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra X7",
+    "cpu_model": "Ultra X7-358H",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": "16",
+    "gpu_type": "Intel Arc GPU",
+    "os": "Windows 11 Pro",
+    "touch": true,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "דגם",
+        "value": "XPS 16 DA16260 XP-RD33-16942"
+      },
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "צבע",
+        "value": "Graphite"
+      },
+      {
+        "label": "מעבד",
+        "value": "Series 3 Intel(R) Core(TM) Ultra X7 Processor 358H (16 Core, 18MB Cache, up to 4.8 GHz)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "32GB LPDDR5x Dual Channel at 9600 MT/s"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "32GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1 TB, M.2, PCIe NVMe, SSD"
+      },
+      {
+        "label": "סוג מסך",
+        "value": "16.0\", Touch, 3.2K, 20-120Hz, OLED, 400 nits"
+      },
+      {
+        "label": "מסך מגע",
+        "value": "Touch"
+      },
+      {
+        "label": "מצלמה קדמית",
+        "value": "8MP/4K HDR webcam"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel(R) Killer(TM) Wi-Fi 7 2230 (BE211) 2×2 + Bluetooth 6 Wireless Card"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "Intel(R) Arc(TM) graphics"
+      },
+      {
+        "label": "USB",
+        "value": "3x Thunderbolt 4 (USB Type-C ) with DisplayPort 2.1 and Power Delivery\nKensington lock supported via USB Type-C ports\nUniversal audio jack"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro, English, Hebrew"
+      },
+      {
+        "label": "משקל",
+        "value": "Starting weight: 1.65 kg"
+      },
+      {
+        "label": "סוללה",
+        "value": "3Cell, 70Whr"
+      },
+      {
+        "label": "קורא טביעת אצבע",
+        "value": "ללא"
+      },
+      {
+        "label": "מקלדת מוארת",
+        "value": "Graphite Backlit Hebrew Keyboard"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
       }
     ]
   },
@@ -15417,7 +15815,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-27-adjustable-stand-monitor-e2726hs/",
     "image": "https://cms.co.il/wp-content/uploads/2026/02/E2726HS-600x543.avif",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "27' | 1920 x 1080 at 100Hz | Display Port, HDMI, VGA | 3Year",
     "screen_size": "27",
     "resolution_raw": "1920 x 1080 at 100Hz",
@@ -16263,7 +16661,7 @@
     "family": "Dell",
     "url": "https://cms.co.il/product/dell-27-plus-monitor-s2725hsm/",
     "image": "https://cms.co.il/wp-content/uploads/2025/12/L_25918-600x534.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "27' | 1920 x 1080 at 144Hz | HDMI | 3Year",
     "screen_size": "27",
     "resolution_raw": "1920 x 1080 at 144Hz",
@@ -25648,7 +26046,7 @@
     "family": "Dell Pro Tower",
     "url": "https://cms.co.il/product/dell-pro-tower-qct1250/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Tower-QCT1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 5-235 | 512GB | 16GB | Intel Graphics | 3Year | Ubuntu",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-235",
@@ -25904,7 +26302,7 @@
     "family": "Dell Pro Tower",
     "url": "https://cms.co.il/product/dell-pro-tower-qct1250-2/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Tower-QCT1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 5-235 | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-235",
@@ -26030,7 +26428,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-slim-qcs1250-2/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Slim-QCS1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 5-235 | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 5",
     "cpu_model": "Ultra 5-235",
@@ -26286,7 +26684,7 @@
     "family": "Dell Pro Tower",
     "url": "https://cms.co.il/product/dell-pro-tower-qct1250-4/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Tower-QCT1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 512GB | 16GB | Intel Graphics | 3Year | Ubuntu",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -26542,7 +26940,7 @@
     "family": "Dell Pro Tower",
     "url": "https://cms.co.il/product/dell-pro-tower-qct1250-3/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Tower-QCT1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -26668,7 +27066,7 @@
     "family": "Dell Pro",
     "url": "https://cms.co.il/product/dell-pro-slim-qcs1250/",
     "image": "https://cms.co.il/wp-content/uploads/2026/11/Dell-Pro-Slim-QCS1250.avif",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -26788,13 +27186,13 @@
     ]
   },
   {
-    "sku": "OP-RD33-17072",
+    "sku": "OP-RD33-17121",
     "name": "Dell Pro Micro QCM1250",
     "category": "desktops",
     "family": "Dell Pro Micro",
-    "url": "https://cms.co.il/product/dell-pro-micro-qcm1250/",
+    "url": "https://cms.co.il/product/dell-pro-micro-qcm1250-%d7%94%d7%a2%d7%aa%d7%a7/",
     "image": "https://cms.co.il/wp-content/uploads/2025/12/desktop-qcm1250-micros-black-bestof-500-ng.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265T | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265T",
@@ -26922,11 +27320,11 @@
     ]
   },
   {
-    "sku": "OP-RD33-17121",
+    "sku": "OP-RD33-17072",
     "name": "Dell Pro Micro QCM1250",
     "category": "desktops",
     "family": "Dell Pro Micro",
-    "url": "https://cms.co.il/product/dell-pro-micro-qcm1250-%d7%94%d7%a2%d7%aa%d7%a7/",
+    "url": "https://cms.co.il/product/dell-pro-micro-qcm1250/",
     "image": "https://cms.co.il/wp-content/uploads/2025/12/desktop-qcm1250-micros-black-bestof-500-ng.png",
     "inStock": false,
     "rawSpec": "Ultra 7-265T | 512GB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
@@ -27488,6 +27886,116 @@
       {
         "label": "גודל דיסק",
         "value": "512GB SSD TLC with DRAM M.2 2280 PCIe Gen4 SED Ready"
+      },
+      {
+        "label": "כרטיס גרפי",
+        "value": "Intel Integrated Graphics"
+      },
+      {
+        "label": "RJ-45",
+        "value": "RJ45 (1 GbE) Ethernet port"
+      },
+      {
+        "label": "USB 2.0",
+        "value": "2×USB 2.0, 2×USB 3.2 Gen 2, 1×USB-C Gen 2×2, יציאה אופציונלית: Thunderbolt 4 (USB-C)"
+      },
+      {
+        "label": "Front Ports",
+        "value": "2×USB 3.2 Gen 1 (אחד עם PowerShare), 1×USB-C Gen 2, 1×USB-C Gen 2×2 עם PowerShare"
+      },
+      {
+        "label": "Audio Out",
+        "value": "1 Global headset jack"
+      },
+      {
+        "label": "HDMI",
+        "value": "2 DisplayPort 1.4a HBR3 ports"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "500W Platinum Regulatory Label EMEA"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro, English, Hebrew"
+      },
+      {
+        "label": "מארז",
+        "value": "Tower"
+      },
+      {
+        "label": "הערות 1",
+        "value": "SD-card slot"
+      },
+      {
+        "label": "הערות 2",
+        "value": "Height: 387 mm/ Width: 187.00 mm/ Depth: 438 mm"
+      },
+      {
+        "label": "הערות 3",
+        "value": "Dell Optical Mouse-MS116/ Dell Multimedia Keyboard-KB216 – Hebrew (QWERTY) – Black"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      }
+    ]
+  },
+  {
+    "sku": "PM-RD33-16770",
+    "name": "Dell Pro Max Tower T2 FCT2250",
+    "category": "desktops",
+    "family": "Dell Pro Max",
+    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-7/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25303.png",
+    "inStock": true,
+    "rawSpec": "Ultra 7-265 | 1TB | 16GB | Intel Graphics | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 7",
+    "cpu_model": "Ultra 7-265",
+    "ram_gb": 16,
+    "disk_gb": 1024,
+    "screen_size": null,
+    "gpu_type": "Intel Graphics",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "דגם",
+        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-16770"
+      },
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "מודל מכונה",
+        "value": "Tower"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel Core Ultra 7 265 (30 MB cache, 20 cores, 20 threads, 1.8 GHz to 5.3 GHz, 65W)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "16GB: 1 x 16 GB, DDR5, 5600 MT/s, non-ECC"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "3"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "128GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1TB SSD TLC with DRAM M.2 2280 PCIe Gen4 SED Ready"
       },
       {
         "label": "כרטיס גרפי",
@@ -28604,7 +29112,7 @@
     "family": "Dell Pro Max",
     "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-28/",
     "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25333.png",
-    "inStock": false,
+    "inStock": true,
     "rawSpec": "Ultra 7-265 | 1TB | 32GB | Intel Graphics | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -28824,7 +29332,7 @@
     "family": "Dell Pro Precision",
     "url": "https://cms.co.il/product/dell-pro-precision-7-t1-pw7t1260-7/",
     "image": "https://cms.co.il/wp-content/uploads/2026/05/ChatGPT-Image-May-12-2026-05_11_47-PM-600x637.png",
-    "inStock": true,
+    "inStock": false,
     "rawSpec": "Ultra 7-265 | 1TB | 32GB | NVIDIA RTX 5060 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 7",
     "cpu_model": "Ultra 7-265",
@@ -29870,6 +30378,124 @@
     ]
   },
   {
+    "sku": "AL-RD33-16752",
+    "name": "Alienware Aurora ACT1250",
+    "category": "desktops",
+    "family": "Alienware",
+    "url": "https://cms.co.il/product/alienware-aurora-act1250/",
+    "image": "https://cms.co.il/wp-content/uploads/2026/03/lienware-Aurora-ACT1250-600x631.png",
+    "inStock": true,
+    "rawSpec": "Ultra 7-265KF | 1TB SSD + 2TB SSD | 32GB | Nvidia RTX 5060 Ti | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 7",
+    "cpu_model": "Ultra 7-265KF",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": null,
+    "gpu_type": "Nvidia RTX 5060 Ti",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "דגם",
+        "value": "Alienware Aurora ACT1250 AL-RD33-16752"
+      },
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "מעבד",
+        "value": "Intel(R) Core(TM) Ultra 7 processor 265KF (20-Core, 66MB Total Cache, 3.3GHz to 5.5GHz)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "32GB Dual Channel DDR5 (2x 16GB – Green) 5200 MT/s"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "0"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "64GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1TB NVMe M.2 PCIe SSD (Boot) + 2TB NVMe M.2 PCIe SSD (Storage)"
+      },
+      {
+        "label": "כרטיס מסך",
+        "value": "NVIDIA(R) GeForce RTX(TM) 5060 Ti 8GB GDDR7"
+      },
+      {
+        "label": "Bluetooth",
+        "value": "Intel Wi-Fi 7 BE200 (2×2) 802.11ax Wireless LAN and Bluetooth"
+      },
+      {
+        "label": "Wireless",
+        "value": "Intel Wi-Fi 7 BE200 (2×2) 802.11ax Wireless LAN and Bluetooth"
+      },
+      {
+        "label": "CHIPSET",
+        "value": "Intel Z890"
+      },
+      {
+        "label": "יציאות USB קדמיות",
+        "value": "2 USB 3.2 Gen 1 (5 Gbps) ports\n1 USB 3.2 Gen 1 (5 Gbps) port with PowerShare\n1 USB 3.2 Gen 2 (10 Gbps) Type-C port with PowerShare"
+      },
+      {
+        "label": "יציאות USB אחוריות",
+        "value": "1 USB4 20 Gbps Type-C port with Power Delivery\n1 USB 3.2 Gen 2 (10 Gbps) Type-C port\n2 USB 3.2 Gen 1 (5 Gbps) ports\n2 USB 2.0 (480 Mbps) ports with Smart Power On"
+      },
+      {
+        "label": "DisplayPort",
+        "value": "3 DisplayPort 2.1b ports"
+      },
+      {
+        "label": "HDMI",
+        "value": "1 HDMI 2.1b port"
+      },
+      {
+        "label": "Audio Out",
+        "value": "1 Universal audio jack\n1 Optical S/PDIF port\n1 Line-in port – 3.5 mm, 2 stack\n1 Line-out port – 3.5 mm, 2 stack"
+      },
+      {
+        "label": "RJ-45",
+        "value": "1 RJ45 ETHERNET PORT (2.5 GBPS)"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "1000W Platinum Rated PSU, Clear Door & 240mm Liquid Cooler with\nAlienFX lighting"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "label": "משקל",
+        "value": "Weight (maximum): 15.37 kg"
+      },
+      {
+        "label": "מקלדת",
+        "value": "Dell Wired Keyboard – KB216 – Hebrew (QWERTY) – Black"
+      },
+      {
+        "label": "עכבר",
+        "value": "Dell Wired Mouse – MS116 – Black"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "Dell 3Yr OnSite Warranty"
+      }
+    ]
+  },
+  {
     "sku": "AL-OP05-16753",
     "name": "Alienware Aurora ACT1250",
     "category": "desktops",
@@ -30200,124 +30826,6 @@
       {
         "label": "סוג האחריות",
         "value": "3Yr ProSupport and Next Business Day On-Site Service"
-      }
-    ]
-  },
-  {
-    "sku": "AL-RD33-16752",
-    "name": "Alienware Aurora ACT1250",
-    "category": "desktops",
-    "family": "Alienware",
-    "url": "https://cms.co.il/product/alienware-aurora-act1250/",
-    "image": "https://cms.co.il/wp-content/uploads/2026/03/lienware-Aurora-ACT1250-600x631.png",
-    "inStock": true,
-    "rawSpec": "Ultra 7-265KF | 1TB SSD + 2TB SSD | 32GB | Nvidia RTX 5060 Ti | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra 7",
-    "cpu_model": "Ultra 7-265KF",
-    "ram_gb": 32,
-    "disk_gb": 1024,
-    "screen_size": null,
-    "gpu_type": "Nvidia RTX 5060 Ti",
-    "os": "Windows 11 Pro",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "דגם",
-        "value": "Alienware Aurora ACT1250 AL-RD33-16752"
-      },
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel(R) Core(TM) Ultra 7 processor 265KF (20-Core, 66MB Total Cache, 3.3GHz to 5.5GHz)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "32GB Dual Channel DDR5 (2x 16GB – Green) 5200 MT/s"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "0"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "64GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1TB NVMe M.2 PCIe SSD (Boot) + 2TB NVMe M.2 PCIe SSD (Storage)"
-      },
-      {
-        "label": "כרטיס מסך",
-        "value": "NVIDIA(R) GeForce RTX(TM) 5060 Ti 8GB GDDR7"
-      },
-      {
-        "label": "Bluetooth",
-        "value": "Intel Wi-Fi 7 BE200 (2×2) 802.11ax Wireless LAN and Bluetooth"
-      },
-      {
-        "label": "Wireless",
-        "value": "Intel Wi-Fi 7 BE200 (2×2) 802.11ax Wireless LAN and Bluetooth"
-      },
-      {
-        "label": "CHIPSET",
-        "value": "Intel Z890"
-      },
-      {
-        "label": "יציאות USB קדמיות",
-        "value": "2 USB 3.2 Gen 1 (5 Gbps) ports\n1 USB 3.2 Gen 1 (5 Gbps) port with PowerShare\n1 USB 3.2 Gen 2 (10 Gbps) Type-C port with PowerShare"
-      },
-      {
-        "label": "יציאות USB אחוריות",
-        "value": "1 USB4 20 Gbps Type-C port with Power Delivery\n1 USB 3.2 Gen 2 (10 Gbps) Type-C port\n2 USB 3.2 Gen 1 (5 Gbps) ports\n2 USB 2.0 (480 Mbps) ports with Smart Power On"
-      },
-      {
-        "label": "DisplayPort",
-        "value": "3 DisplayPort 2.1b ports"
-      },
-      {
-        "label": "HDMI",
-        "value": "1 HDMI 2.1b port"
-      },
-      {
-        "label": "Audio Out",
-        "value": "1 Universal audio jack\n1 Optical S/PDIF port\n1 Line-in port – 3.5 mm, 2 stack\n1 Line-out port – 3.5 mm, 2 stack"
-      },
-      {
-        "label": "RJ-45",
-        "value": "1 RJ45 ETHERNET PORT (2.5 GBPS)"
-      },
-      {
-        "label": "ספק כוח",
-        "value": "1000W Platinum Rated PSU, Clear Door & 240mm Liquid Cooler with\nAlienFX lighting"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro"
-      },
-      {
-        "label": "משקל",
-        "value": "Weight (maximum): 15.37 kg"
-      },
-      {
-        "label": "מקלדת",
-        "value": "Dell Wired Keyboard – KB216 – Hebrew (QWERTY) – Black"
-      },
-      {
-        "label": "עכבר",
-        "value": "Dell Wired Mouse – MS116 – Black"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנים אחריות יצרן באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "Dell 3Yr OnSite Warranty"
       }
     ]
   },
@@ -31116,6 +31624,116 @@
     ]
   },
   {
+    "sku": "PM-RD33-16965",
+    "name": "Dell Pro Max Tower T2 FCT2250",
+    "category": "desktops",
+    "family": "Dell Pro Max",
+    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-31/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25339.png",
+    "inStock": true,
+    "rawSpec": "Ultra 7-265K | 1TB | 32GB | NVIDIA RTX 4000 | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 7",
+    "cpu_model": "Ultra 7-265K",
+    "ram_gb": 32,
+    "disk_gb": 1024,
+    "screen_size": null,
+    "gpu_type": "NVIDIA RTX 4000",
+    "os": "Windows 11 Pro",
+    "touch": false,
+    "color": null,
+    "warranty_years": 3,
+    "fullSpecs": [
+      {
+        "label": "דגם",
+        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-16965"
+      },
+      {
+        "label": "יצרן",
+        "value": "Dell"
+      },
+      {
+        "label": "מודל מכונה",
+        "value": "Tower"
+      },
+      {
+        "label": "מעבד",
+        "value": "ntel Core Ultra 7 265K (30 MB cache, 20 cores, 20 threads, 3.3 GHz to 5.5 GHz, 125W)"
+      },
+      {
+        "label": "נפח זיכרון",
+        "value": "32GB: 1 x 32 GB, DDR5, 5600 MT/s, non-ECC"
+      },
+      {
+        "label": "חריצי זיכרון פנויים",
+        "value": "3"
+      },
+      {
+        "label": "תמיכה בזיכרון מקסימלי",
+        "value": "128GB"
+      },
+      {
+        "label": "גודל דיסק",
+        "value": "1TB SSD TLC with DRAM M.2 2280 PCIe Gen4 SED Ready"
+      },
+      {
+        "label": "כרטיס גרפי",
+        "value": "NVIDIA RTX PRO 4000 Blackwell Workstation Edition (145W), 24GB GDDR7 with ECC, 4DP"
+      },
+      {
+        "label": "RJ-45",
+        "value": "RJ45 (1 GbE) Ethernet port"
+      },
+      {
+        "label": "USB 2.0",
+        "value": "2×USB 2.0, 2×USB 3.2 Gen 2, 1×USB-C Gen 2×2, יציאה אופציונלית: Thunderbolt 4 (USB-C)"
+      },
+      {
+        "label": "Front Ports",
+        "value": "2×USB 3.2 Gen 1 (אחד עם PowerShare), 1×USB-C Gen 2, 1×USB-C Gen 2×2 עם PowerShare"
+      },
+      {
+        "label": "Audio Out",
+        "value": "1 Global headset jack"
+      },
+      {
+        "label": "HDMI",
+        "value": "2 DisplayPort 1.4a HBR3 ports"
+      },
+      {
+        "label": "ספק כוח",
+        "value": "1500W Platinum Regulatory Label EMEA"
+      },
+      {
+        "label": "מערכת הפעלה",
+        "value": "Windows 11 Pro, English, Hebrew"
+      },
+      {
+        "label": "מארז",
+        "value": "Tower"
+      },
+      {
+        "label": "הערות 1",
+        "value": "SD-card slot"
+      },
+      {
+        "label": "הערות 2",
+        "value": "Height: 387 mm/ Width: 187.00 mm/ Depth: 438 mm"
+      },
+      {
+        "label": "הערות 3",
+        "value": "Dell Optical Mouse-MS116/ Dell Multimedia Keyboard-KB216 – Hebrew (QWERTY) – Black"
+      },
+      {
+        "label": "משך האחריות",
+        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
+      },
+      {
+        "label": "סוג האחריות",
+        "value": "3Yr ProSupport and Next Business Day On-Site Service"
+      }
+    ]
+  },
+  {
     "sku": "AL-RD33-16753",
     "name": "Alienware Aurora ACT1250",
     "category": "desktops",
@@ -31344,20 +31962,20 @@
     ]
   },
   {
-    "sku": "PM-RD33-16965",
+    "sku": "PM-RD33-17143",
     "name": "Dell Pro Max Tower T2 FCT2250",
     "category": "desktops",
     "family": "Dell Pro Max",
-    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-31/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25339.png",
+    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-26/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25337.png",
     "inStock": true,
-    "rawSpec": "Ultra 7-265K | 1TB | 32GB | NVIDIA RTX 4000 | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra 7",
-    "cpu_model": "Ultra 7-265K",
+    "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 5080 | 3Year | Windows 11 Pro",
+    "cpu_type": "Ultra 9",
+    "cpu_model": "Ultra 9-285K",
     "ram_gb": 32,
     "disk_gb": 1024,
     "screen_size": null,
-    "gpu_type": "NVIDIA RTX 4000",
+    "gpu_type": "NVIDIA RTX 5080",
     "os": "Windows 11 Pro",
     "touch": false,
     "color": null,
@@ -31365,7 +31983,7 @@
     "fullSpecs": [
       {
         "label": "דגם",
-        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-16965"
+        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-17143"
       },
       {
         "label": "יצרן",
@@ -31377,7 +31995,7 @@
       },
       {
         "label": "מעבד",
-        "value": "ntel Core Ultra 7 265K (30 MB cache, 20 cores, 20 threads, 3.3 GHz to 5.5 GHz, 125W)"
+        "value": "Intel Core Ultra 9 285K (36 MB cache, 24 cores, 24 threads, 3.2 GHz to 5.7 GHz, 125W)"
       },
       {
         "label": "נפח זיכרון",
@@ -31397,7 +32015,7 @@
       },
       {
         "label": "כרטיס גרפי",
-        "value": "NVIDIA RTX PRO 4000 Blackwell Workstation Edition (145W), 24GB GDDR7 with ECC, 4DP"
+        "value": "NVIDIA GeForce RTX 5080 16GB GDDR7 3xDP 1xHDMI"
       },
       {
         "label": "RJ-45",
@@ -31454,20 +32072,20 @@
     ]
   },
   {
-    "sku": "PM-RD33-17143",
+    "sku": "PM-RD33-16950",
     "name": "Dell Pro Max Tower T2 FCT2250",
     "category": "desktops",
     "family": "Dell Pro Max",
-    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-26/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25337.png",
+    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-30/",
+    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25340.png",
     "inStock": true,
-    "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 5080 | 3Year | Windows 11 Pro",
+    "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 4000 | 3Year | Windows 11 Pro",
     "cpu_type": "Ultra 9",
     "cpu_model": "Ultra 9-285K",
     "ram_gb": 32,
     "disk_gb": 1024,
     "screen_size": null,
-    "gpu_type": "NVIDIA RTX 5080",
+    "gpu_type": "NVIDIA RTX 4000",
     "os": "Windows 11 Pro",
     "touch": false,
     "color": null,
@@ -31475,7 +32093,7 @@
     "fullSpecs": [
       {
         "label": "דגם",
-        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-17143"
+        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-16950"
       },
       {
         "label": "יצרן",
@@ -31507,7 +32125,7 @@
       },
       {
         "label": "כרטיס גרפי",
-        "value": "NVIDIA GeForce RTX 5080 16GB GDDR7 3xDP 1xHDMI"
+        "value": "NVIDIA RTX PRO 4000 Blackwell Workstation Edition (145W), 24GB GDDR7 with ECC, 4DP"
       },
       {
         "label": "RJ-45",
@@ -31678,116 +32296,6 @@
       {
         "label": "סוג האחריות",
         "value": "Dell 3Yr OnSite Warranty"
-      }
-    ]
-  },
-  {
-    "sku": "PM-RD33-16950",
-    "name": "Dell Pro Max Tower T2 FCT2250",
-    "category": "desktops",
-    "family": "Dell Pro Max",
-    "url": "https://cms.co.il/product/dell-pro-max-tower-t2-fct2250-30/",
-    "image": "https://cms.co.il/wp-content/uploads/2025/08/L_25340.png",
-    "inStock": true,
-    "rawSpec": "Ultra 9-285K | 1TB | 32GB | NVIDIA RTX 4000 | 3Year | Windows 11 Pro",
-    "cpu_type": "Ultra 9",
-    "cpu_model": "Ultra 9-285K",
-    "ram_gb": 32,
-    "disk_gb": 1024,
-    "screen_size": null,
-    "gpu_type": "NVIDIA RTX 4000",
-    "os": "Windows 11 Pro",
-    "touch": false,
-    "color": null,
-    "warranty_years": 3,
-    "fullSpecs": [
-      {
-        "label": "דגם",
-        "value": "Dell Pro Max Tower T2 FCT2250 PM-RD33-16950"
-      },
-      {
-        "label": "יצרן",
-        "value": "Dell"
-      },
-      {
-        "label": "מודל מכונה",
-        "value": "Tower"
-      },
-      {
-        "label": "מעבד",
-        "value": "Intel Core Ultra 9 285K (36 MB cache, 24 cores, 24 threads, 3.2 GHz to 5.7 GHz, 125W)"
-      },
-      {
-        "label": "נפח זיכרון",
-        "value": "32GB: 1 x 32 GB, DDR5, 5600 MT/s, non-ECC"
-      },
-      {
-        "label": "חריצי זיכרון פנויים",
-        "value": "3"
-      },
-      {
-        "label": "תמיכה בזיכרון מקסימלי",
-        "value": "128GB"
-      },
-      {
-        "label": "גודל דיסק",
-        "value": "1TB SSD TLC with DRAM M.2 2280 PCIe Gen4 SED Ready"
-      },
-      {
-        "label": "כרטיס גרפי",
-        "value": "NVIDIA RTX PRO 4000 Blackwell Workstation Edition (145W), 24GB GDDR7 with ECC, 4DP"
-      },
-      {
-        "label": "RJ-45",
-        "value": "RJ45 (1 GbE) Ethernet port"
-      },
-      {
-        "label": "USB 2.0",
-        "value": "2×USB 2.0, 2×USB 3.2 Gen 2, 1×USB-C Gen 2×2, יציאה אופציונלית: Thunderbolt 4 (USB-C)"
-      },
-      {
-        "label": "Front Ports",
-        "value": "2×USB 3.2 Gen 1 (אחד עם PowerShare), 1×USB-C Gen 2, 1×USB-C Gen 2×2 עם PowerShare"
-      },
-      {
-        "label": "Audio Out",
-        "value": "1 Global headset jack"
-      },
-      {
-        "label": "HDMI",
-        "value": "2 DisplayPort 1.4a HBR3 ports"
-      },
-      {
-        "label": "ספק כוח",
-        "value": "1500W Platinum Regulatory Label EMEA"
-      },
-      {
-        "label": "מערכת הפעלה",
-        "value": "Windows 11 Pro, English, Hebrew"
-      },
-      {
-        "label": "מארז",
-        "value": "Tower"
-      },
-      {
-        "label": "הערות 1",
-        "value": "SD-card slot"
-      },
-      {
-        "label": "הערות 2",
-        "value": "Height: 387 mm/ Width: 187.00 mm/ Depth: 438 mm"
-      },
-      {
-        "label": "הערות 3",
-        "value": "Dell Optical Mouse-MS116/ Dell Multimedia Keyboard-KB216 – Hebrew (QWERTY) – Black"
-      },
-      {
-        "label": "משך האחריות",
-        "value": "שלוש שנות אחריות יצרן פרוספורט באתר הלקוח"
-      },
-      {
-        "label": "סוג האחריות",
-        "value": "3Yr ProSupport and Next Business Day On-Site Service"
       }
     ]
   },
