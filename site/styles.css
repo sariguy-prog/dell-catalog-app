@@ -107,19 +107,11 @@ body {
     justify-content: center;
   }
 
-  /* גודל גופן יחסי לרוחב התצוגה (vw), כמו התמונה עצמה (width:100%) - כך
-     שהמלל שלנו גדל/קטן באותו יחס בדיוק כמו הבאנר, ולא "נשאר קטן" מולו
-     במסכים רחבים מאוד */
-  .site-header h1 {
-    font-size: clamp(1.3rem, 2.1vw, 3.2rem);
-  }
-
-  .subtitle {
-    font-size: clamp(0.75rem, 0.85vw, 1.05rem);
-  }
-
-  .header-notice {
-    font-size: clamp(0.75rem, 0.75vw, 0.95rem);
+  /* הכיתוב כבר מוטמע בתוך תמונת הבאנר עצמה, אז מוסתר כאן כדי לא להכפיל טקסט מעליה */
+  .site-header h1,
+  .site-header .subtitle,
+  .site-header .header-notice {
+    display: none;
   }
 }
 
@@ -225,7 +217,24 @@ body {
   gap: 6px;
   max-height: 180px;
   overflow-y: auto;
-  padding-right: 2px;
+  padding-right: 6px;
+  /* direction: ltr מזיז את פס הגלילה של הדפדפן לצד ימין (במקום שמאל, ברירת המחדל ב-RTL) */
+  direction: ltr;
+  scrollbar-width: thin;
+  scrollbar-color: var(--brand) transparent;
+}
+
+.checkbox-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.checkbox-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.checkbox-list::-webkit-scrollbar-thumb {
+  background: var(--brand);
+  border-radius: 999px;
 }
 
 .checkbox-list label {
@@ -234,6 +243,8 @@ body {
   gap: 8px;
   font-size: 0.88rem;
   cursor: pointer;
+  /* מחזיר את התוכן עצמו לכיוון RTL תקין, למרות שהמכל הפך ל-ltr לצורך פס הגלילה */
+  direction: rtl;
 }
 
 .checkbox-list input {
@@ -276,20 +287,10 @@ body {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
-.product-card.selected {
-  outline: 2px solid var(--brand);
-}
-
 .card-top {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
-}
-
-.select-checkbox {
-  width: 20px;
-  height: 20px;
-  cursor: pointer;
 }
 
 .recommended-badge {
@@ -437,42 +438,8 @@ body {
   padding: 60px 20px;
 }
 
-.selection-bar[hidden] {
-  display: none;
-}
-
 .products-grid[hidden] {
   display: none;
-}
-
-.selection-bar {
-  position: fixed;
-  bottom: 0;
-  right: 0;
-  left: 0;
-  background: #fff;
-  border-top: 1px solid var(--border);
-  padding: 12px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.08);
-  z-index: 20;
-}
-
-.selection-count {
-  font-weight: 700;
-}
-
-.selection-actions {
-  display: flex;
-  gap: 10px;
-}
-
-.selection-actions .whatsapp-btn {
-  width: auto;
-  padding: 10px 20px;
 }
 
 .modal-overlay {
@@ -627,14 +594,5 @@ body {
   .filters-panel-inner {
     max-height: 90vh;
     margin-top: 6vh;
-  }
-
-  .selection-bar {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .selection-actions {
-    flex-direction: column;
   }
 }
